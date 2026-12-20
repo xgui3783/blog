@@ -587,6 +587,16 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/glmatrix/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/quaternion/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/examcopedia/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -603,16 +613,6 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/openshift/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/glmatrix/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/quaternion/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -647,6 +647,16 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/webpack/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/cli/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/nodejs/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -677,16 +687,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/webpack/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/cli/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/ssl/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -698,6 +698,11 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/openssl/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/zonejs/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -717,16 +722,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/zonejs/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/bitshift/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/k8s/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -738,6 +733,11 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/yml/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/bitshift/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -757,6 +757,11 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/git/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/http/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -772,7 +777,12 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/git/</loc>
+		<loc>https://pandamakes.me/tags/linux/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/debug/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -782,7 +792,17 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/debug/</loc>
+		<loc>https://pandamakes.me/tags/coding/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/update/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/ai/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -793,11 +813,6 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/reflection/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/linux/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -822,17 +837,22 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/coding/</loc>
+		<loc>https://pandamakes.me/tags/android-studio/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/update/</loc>
+		<loc>https://pandamakes.me/tags/gradle/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/ai/</loc>
+		<loc>https://pandamakes.me/tags/lesson-learnt-the-hard-way/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/gazing/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -852,22 +872,17 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/android-studio/</loc>
+		<loc>https://pandamakes.me/tags/angularelements/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/gradle/</loc>
+		<loc>https://pandamakes.me/tags/webcomponents/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/lesson-learnt-the-hard-way/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/gazing/</loc>
+		<loc>https://pandamakes.me/tags/frontend/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -893,21 +908,6 @@
 	
 	<url>
 		<loc>https://pandamakes.me/tags/mongoose/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/angularelements/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/webcomponents/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/frontend/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -982,16 +982,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/npm/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://pandamakes.me/tags/nvm/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/canvas/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -1017,7 +1007,12 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/imago/</loc>
+		<loc>https://pandamakes.me/tags/npm/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/nvm/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
@@ -1062,6 +1057,11 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/imago/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/animation/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -1092,6 +1092,11 @@
 	</url>
 	
 	<url>
+		<loc>https://pandamakes.me/tags/programming/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
 		<loc>https://pandamakes.me/tags/bug/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -1117,11 +1122,6 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/programming/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/imagemagick/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
@@ -1132,17 +1132,17 @@
 	</url>
 	
 	<url>
-		<loc>https://pandamakes.me/tags/jokes/</loc>
-		<lastmod>2026-12-20</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://pandamakes.me/tags/hacked/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
 	<url>
 		<loc>https://pandamakes.me/tags/twitter/</loc>
+		<lastmod>2026-12-20</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://pandamakes.me/tags/jokes/</loc>
 		<lastmod>2026-12-20</lastmod>
 	</url>
 	
